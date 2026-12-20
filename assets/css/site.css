@@ -141,7 +141,7 @@ p { margin: 0 0 1em; }
 .contact-list { margin: 0; }
 .contact-list dt { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-top: 18px; }
 .contact-list dd { margin: 2px 0 0; font-size: 1.1rem; }
-.contact-list a { color: #fff; }
+.contact-list a, .contact-list .email { color: #fff; }
 
 .contact-card { background: #fff; color: var(--navy); border-radius: 12px; padding: 40px; }
 .field { margin-bottom: 26px; }

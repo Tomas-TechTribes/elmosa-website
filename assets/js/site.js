@@ -66,3 +66,8 @@
       });
   });
 })();
+
+// Show e-mail addresses as readable text without putting them in the HTML (anti-spam)
+document.querySelectorAll(".email[data-u][data-d]").forEach(function (el) {
+  el.textContent = el.dataset.u + "\u0040" + el.dataset.d;
+});
